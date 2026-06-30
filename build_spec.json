@@ -1,0 +1,20 @@
+{
+  "id": "ChIJvTi2Zg6hHBUR0mRPhLaxKTc",
+  "name": "GOLD EXCHANGE",
+  "arabic_name": "",
+  "slug": "gold-exchange",
+  "whatsapp": "962777441133",
+  "phone": "+962 7 7744 1133",
+  "category": "jewelry store",
+  "silver": false,
+  "address": "Shatt Al- Arab St،، XV8F+JHM، ش. حمزة اللبدي،، عمّان،، Jordan",
+  "rating": 4.5,
+  "reviews": 40,
+  "maps_url": "https://maps.google.com/?cid=3974903543593133266&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "lat": 31.966578499999997,
+  "lng": 35.873924599999995,
+  "map_embed": "https://maps.google.com/maps?q=31.966578499999997,35.873924599999995&z=17&hl=ar&output=embed",
+  "n_photos": 5,
+  "repo": "demo-gold-exchange",
+  "demo_url": "https://aro-software.github.io/demo-gold-exchange/"
+}
